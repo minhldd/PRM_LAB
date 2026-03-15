@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/option_share"
+        android:title="@string/option_share" />
+
+    <item
+        android:id="@+id/option_search"
+        android:title="@string/option_search" />
+
+    <item
+        android:id="@+id/option_context"
+        android:title="@string/option_context">
+        <menu>
+            <item
+                android:id="@+id/option_email"
+                android:title="@string/option_email" />
+            <item
+                android:id="@+id/option_phone"
+                android:title="@string/option_phone" />
+        </menu>
+    </item>
+</menu>

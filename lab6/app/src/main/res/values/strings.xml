@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">lab6</string>
+    <string name="menu_lab_title">LAB 6 - MENU</string>
+    <string name="menu_lab_hint">Mở Option Menu ở góc phải, click Popup Menu hoặc long-click nút Chọn màu.</string>
+    <string name="popup_button_label">Popup Menu</string>
+    <string name="context_button_label">Chọn màu (long-click)</string>
+    <string name="toast_selected_item">Bạn đã chọn item %1$s</string>
+    <string name="context_menu_title">Chọn màu nền</string>
+
+    <string name="option_share">Share</string>
+    <string name="option_search">Search</string>
+    <string name="option_context">Context</string>
+    <string name="option_email">Email</string>
+    <string name="option_phone">Phone</string>
+
+    <string name="popup_item_add">Add</string>
+    <string name="popup_item_edit">Edit</string>
+    <string name="popup_item_delete">Delete</string>
+
+    <string name="color_red">Đỏ</string>
+    <string name="color_green">Xanh lá</string>
+    <string name="color_blue">Xanh dương</string>
+    <string name="color_yellow">Vàng</string>
+</resources>

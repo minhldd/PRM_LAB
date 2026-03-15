@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Hello Application</string>
+    <string name="title_people">Hello Application</string>
+    <string name="title_edit_person">Person Details</string>
+    <string name="hint_first_name">Enter first name</string>
+    <string name="hint_last_name">Enter last name</string>
+    <string name="save">SAVE</string>
+    <string name="empty_people">No person saved yet</string>
+    <string name="delete_person">Delete person</string>
+    <string name="delete_person_message">Do you want to remove this person?</string>
+    <string name="edit">Edit</string>
+    <string name="validation_required">Please enter both first name and last name</string>
+</resources>

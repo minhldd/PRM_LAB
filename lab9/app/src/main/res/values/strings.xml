@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">SQLite Tasks</string>
+    <string name="title_lab9">SQLite Tasks</string>
+    <string name="empty_tasks">Chua co cong viec nao</string>
+    <string name="hint_task_name">Nhap ten cong viec</string>
+    <string name="hint_task_content">Nhap noi dung cong viec</string>
+    <string name="menu_add_task">Them</string>
+    <string name="dialog_add_title">Them cong viec</string>
+    <string name="dialog_edit_title">Cap nhat cong viec</string>
+    <string name="btn_add">Them</string>
+    <string name="btn_update">Cap nhat</string>
+    <string name="btn_cancel">Huy</string>
+    <string name="btn_edit">Sua</string>
+    <string name="btn_delete">Xoa</string>
+    <string name="delete_title">Xoa cong viec</string>
+    <string name="delete_message">Ban co chac muon xoa cong viec nay?</string>
+    <string name="task_name_label">Ten cong viec</string>
+    <string name="task_content_label">Noi dung</string>
+    <string name="validation_task_name">Ten cong viec khong duoc de trong</string>
+    <string name="toast_task_added">Da them cong viec</string>
+    <string name="toast_task_updated">Da cap nhat cong viec</string>
+    <string name="toast_task_deleted">Da xoa cong viec</string>
+</resources>

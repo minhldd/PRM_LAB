@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">lab7</string>
+    <string name="title_permission_android">PermissionAndroid</string>
+    <string name="btn_request_permission">REQUEST PERMISSION</string>
+    <string name="btn_open_settings_permission">OPEN SETTINGS PERMISSION</string>
+    <string name="permission_granted">PERMISSION Is Granted</string>
+    <string name="permission_denied">Permission denied</string>
+</resources>

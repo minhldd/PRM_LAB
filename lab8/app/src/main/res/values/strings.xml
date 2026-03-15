@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Lab8_Notifications</string>
+    <string name="title_lab8_notifications">Lab8_Notifications</string>
+    <string name="send_notification">SEND NOTIFICATION</string>
+    <string name="notification_title">Title push notification</string>
+    <string name="notification_message">Message push notification</string>
+    <string name="notification_permission_required">Please allow notification permission</string>
+</resources>

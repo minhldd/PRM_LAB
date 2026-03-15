@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Lab12 Fragment</string>
+    <string name="title_lab12">Fragment Demo</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="home_title">Home Fragment</string>
+    <string name="dashboard_title">Dashboard Fragment</string>
+    <string name="notifications_title">Notification Fragment</string>
+    <string name="shared_value_label">Shared number: %1$d</string>
+    <string name="up_number">Up Number</string>
+</resources>

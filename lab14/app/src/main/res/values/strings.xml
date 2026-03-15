@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">OpenStreetMap Demo</string>
+    <string name="show_map">Show OpenStreetMap</string>
+    <string name="map_title">OpenStreetMap</string>
+    <string name="marker_title">Ho Chi Minh City</string>
+    <string name="marker_snippet">Demo marker using OpenStreetMap tiles</string>
+    <string name="hint_search_place">Nhap dia diem can tim</string>
+    <string name="search">Tim kiem</string>
+    <string name="current_location">Vi tri hien tai</string>
+    <string name="location_permission_denied">Location permission denied</string>
+    <string name="place_not_found">Khong tim thay dia diem</string>
+    <string name="location_unavailable">Chua lay duoc vi tri hien tai</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="page_top">#F2F7FF</color>
+    <color name="page_bottom">#FFF7ED</color>
+    <color name="card_surface">#FDFDFD</color>
+    <color name="card_border">#D7E3F4</color>
+    <color name="text_primary">#162033</color>
+    <color name="text_secondary">#61708A</color>
+    <color name="accent">#0F766E</color>
+    <color name="accent_soft">#DFF7F1</color>
+    <color name="button_secondary">#1D4ED8</color>
+</resources>

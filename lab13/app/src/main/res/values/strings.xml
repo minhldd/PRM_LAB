@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Firebase Auth</string>
+    <string name="sign_in_google">Dang nhap bang Google</string>
+    <string name="sign_in_email">Dang nhap bang Email/Password</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="home_message">Welcome to Home Screen</string>
+    <string name="auth_failed">Authentication failed.</string>
+    <string name="already_signed_in">You are already signed in.</string>
+    <string name="signed_in_as">Signed in as: %1$s</string>
+    <string name="sign_out">Dang xuat</string>
+    <string name="validation_auth">Please enter valid email and password</string>
+</resources>
